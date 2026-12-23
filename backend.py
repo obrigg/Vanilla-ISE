@@ -34,6 +34,7 @@ syslog_server = os.environ.get("SYSLOG_SERVER", "")
 voucher_group_A = "AAA-Vouchers"
 voucher_group_B = "BBB-Vouchers"
 voucher_group_C = "CCC-Vouchers"
+voucher_group_D = "PCs-WIN11-Upgrade"
 timeout = 15 * 60  # in minutes
 batch = 50
 
